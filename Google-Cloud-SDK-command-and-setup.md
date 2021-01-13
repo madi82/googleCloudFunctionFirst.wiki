@@ -12,10 +12,14 @@ gcloud config set project [YOUR_PROJECT_ID]
 Please check if your project has enabled Cloud Build API or not. To navigate 
 ```
 Goto GCP console
-Search for API and Service 
-Select Library
-Inside that search for Cloud Build API 
-click on enable button
+Search for "API and Service" 
+Select "Library"
+Inside that search for "Cloud Build API"
+Click on enable button
+```
+Goto specific folder
+```
+cd [FOLDER_NAME]
 ```
 
 Then we deploy our function with this command:
