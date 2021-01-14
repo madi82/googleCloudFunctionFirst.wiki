@@ -43,6 +43,10 @@ or you can type below command and copy the bearer token then open **postman** an
 gcloud auth print-identity-token
 ```
 
+More we need to get an idea 
+```
+https://cloud.google.com/functions/docs/securing/authenticating#firebase_authentication
+```
 
 ## Deploying cloud functions with environment variables and other dependencies
 We have to create a `.env.yaml` file and a `requirements.txt` file
