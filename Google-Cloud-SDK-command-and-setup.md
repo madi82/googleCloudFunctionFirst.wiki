@@ -26,6 +26,19 @@ Then we deploy our function with this command:
 ```
 gcloud functions deploy [FUNCTION_NAME] --runtime python37 --trigger-http
 ```
+
+When we deploy it will ask function to deploy publicly to access all say NO. We will invoke function securely as we have limit of 2M per day requests
+
+Once we deploy function and to invoke it, developer can use following command.
+
+```
+curl https://us-central1-cloudfunctionfirst.cloudfunctions.net/hello_world -H "Authorization: bearer $(gcloud auth print-identity-token)"
+
+curl https://REGION-PROJECT_ID.cloudfunctions.net/FUNCTION_NAME -H "Authorization: bearer $(gcloud auth print-identity-token)"
+```
+
+
+
 ## Deploying cloud functions with environment variables and other dependencies
 We have to create a `.env.yaml` file and a `requirements.txt` file
 in the same directory of our `main.py` and then run
