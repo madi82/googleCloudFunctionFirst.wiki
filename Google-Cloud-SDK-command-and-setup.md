@@ -32,8 +32,6 @@ When we deploy it will ask function to deploy publicly to access all say NO. We 
 Once we deploy function and to invoke it, developer can use following command.
 
 ```
-curl https://us-central1-cloudfunctionfirst.cloudfunctions.net/hello_world -H "Authorization: bearer $(gcloud auth print-identity-token)"
-
 curl https://REGION-PROJECT_ID.cloudfunctions.net/FUNCTION_NAME -H "Authorization: bearer $(gcloud auth print-identity-token)"
 ```
 
