@@ -26,6 +26,11 @@ Then we deploy our function with this command:
 ```
 gcloud functions deploy [FUNCTION_NAME] --runtime python37 --trigger-http
 ```
+## Deleting a Cloud Function
+To delete a Cloud Function run the following command:
+```
+gcloud functions delete [FUNCTION_NAME]
+```
 
 ## Securely test deployed function
  
@@ -43,29 +48,22 @@ or you can type below command and copy the bearer token then open **postman** an
 gcloud auth print-identity-token
 ```
 
-More we need to get an idea 
+[_pending_] More we need to get an idea - above is for developers and best practice is for end user auth. We can try when we build client side application
 ```
 https://cloud.google.com/functions/docs/securing/authenticating#firebase_authentication
 ```
 
-## Deploying cloud functions with environment variables and other dependencies
+## [_pending_] Deploying cloud functions with environment variables and other dependencies
 We have to create a `.env.yaml` file and a `requirements.txt` file
 in the same directory of our `main.py` and then run
 the following command:
 ```
 gcloud functions deploy [FUNCTION_NAME] --env-vars-file .env.yaml --runtime python37 --trigger-http
 ```
-## Schedule Cloud Functions
+## Schedule Cloud Functions [_No need to learn as of now but we should know_]
 
 When you create a job using the gcloud command line, you use different commands for each target type. For sample command lines, click on the target links below:
 
 1. HTTP
 2. Pub/Sub
 3. App Engine HTTP
-
-
-## Deleting a Cloud Function
-To delete a Cloud Function run the following command:
-```
-gcloud functions delete [FUNCTION_NAME]
-```
