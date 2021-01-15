@@ -59,9 +59,9 @@ gcloud functions deploy [FUNCTION_NAME] --env-vars-file .env.yaml --runtime pyth
 
 When you create a job using the gcloud command line, you use different commands for each target type. For sample command lines, click on the target links below:
 
-HTTP
-Pub/Sub
-App Engine HTTP
+1. HTTP
+2. Pub/Sub
+3. App Engine HTTP
 
 
 ## Deleting a Cloud Function
